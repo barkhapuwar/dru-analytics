@@ -1,12 +1,12 @@
 {
   "days_covered": [
-    "2026-11-21",
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-28"
   ],
   "emails": {
     "06dinesh@gmail.com": [
@@ -338,6 +338,9 @@
     ],
     "accounts@cagpride.com": [
       "Chives All Day Diner"
+    ],
+    "accounts@carysilinox.com": [
+      "Coco Chico Specialty Cafe"
     ],
     "accounts@cconceptt.com": [
       "Sangria"
@@ -1651,6 +1654,9 @@
     "avecafedxb@gmail.com": [
       "Ave Dubai"
     ],
+    "avelunecafe@gmail.com": [
+      "Avelune Cafe"
+    ],
     "avighnaenterprise2026@gmail.com": [
       "Thancos Natural Ice Cream"
     ],
@@ -2303,6 +2309,9 @@
     ],
     "buntydeshmukh2@gmail.com": [
       "Brickyard Resort"
+    ],
+    "buntyruchi84@gmail.com": [
+      "Vegmantra"
     ],
     "burgerito555@gmail.com": [
       "Burgerito"
@@ -3991,6 +4000,9 @@
     "fnb.rajkot@saraza.in": [
       "Saraza"
     ],
+    "fnb.weaverresort@gmail.com": [
+      "Goldfinch Restaurant"
+    ],
     "fnb@royalsarovar.com": [
       "Royal Sarovar Portico"
     ],
@@ -4523,6 +4535,9 @@
     ],
     "gtb.co2026@gmail.com": [
       "JK Burgers"
+    ],
+    "guestexecutive@rgvbrewing.in": [
+      "Long Boat Brewing Co"
     ],
     "guestrelations.hyd@total-environment.com": [
       "Windmills Craftworks"
@@ -9040,6 +9055,9 @@
     "pratikpashte1010@gmail.com": [
       "The Moonlight"
     ],
+    "pravatswain44@gmail.com": [
+      "Kingpin Restro Bar"
+    ],
     "praveen.rajpal@gmail.com": [
       "Mumbai Chinese"
     ],
@@ -10538,6 +10556,7 @@
       "Project Health",
       "RCP Group",
       "Rai Chicken",
+      "Risch Cafe",
       "SVM Group of Hotels",
       "Sagar Ratna",
       "Sandeep Global Ventures",
@@ -10945,6 +10964,9 @@
     ],
     "shantanunlrcd@gmail.com": [
       "NAND LAL RAM CHARAN DASS"
+    ],
+    "sharadsingh.chandravat@gmail.com": [
+      "Tealogy cafe burari"
     ],
     "sharagupta88@gmail.com": [
       "The Rasoiya Street"
@@ -11369,6 +11391,9 @@
     ],
     "smitbadiani@gmail.com": [
       "Just Bake It"
+    ],
+    "smokingbihari2026@gmail.com": [
+      "Smoking Bihari"
     ],
     "smoothiefactoryambala@gmail.com": [
       "Smoothie Factory"
@@ -13535,5 +13560,5 @@
       "Zorko Gwalior"
     ]
   },
-  "generated_at": "2026-11-28T07:40:52+05:30"
+  "generated_at": "2026-11-29T06:24:51+05:30"
 }
