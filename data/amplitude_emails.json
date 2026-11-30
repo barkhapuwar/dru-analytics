@@ -1,12 +1,12 @@
 {
   "days_covered": [
-    "2026-11-22",
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "emails": {
     "06dinesh@gmail.com": [
@@ -1259,6 +1259,9 @@
     ],
     "anushka@chaichaico.com": [
       "Chai Chai Co"
+    ],
+    "anushka@jaivilas.com": [
+      "Hotel Jai Vilas"
     ],
     "anushka@ootathindi.com": [
       "Oota Thindi"
@@ -7081,6 +7084,9 @@
     "manishchawla7777@gmail.com": [
       "Meridian Sambhajinagar"
     ],
+    "manishp26@gmail.com": [
+      "Laziz Pizza Purnea"
+    ],
     "manishr43@gmail.com": [
       "Soki and Olive Garden"
     ],
@@ -12162,6 +12168,9 @@
     "tastyrestaurant2016@gmail.com": [
       "Tasty Veg Restaurant"
     ],
+    "tatsatco@gmail.com": [
+      "Om Snacks"
+    ],
     "taufiq@gmail.com": [
       "Tandoor Villa"
     ],
@@ -13482,6 +13491,9 @@
     "yubufriedchicken@gmail.com": [
       "Yubu Fried Chicken"
     ],
+    "yumm.egattur@gmail.com": [
+      "Yumm Restaurant"
+    ],
     "yumminasr@gmail.com": [
       "Yummin"
     ],
@@ -13560,5 +13572,5 @@
       "Zorko Gwalior"
     ]
   },
-  "generated_at": "2026-11-29T06:24:51+05:30"
+  "generated_at": "2026-11-30T07:25:15+05:30"
 }
