@@ -1,12 +1,12 @@
 {
   "days_covered": [
-    "2026-11-24",
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "emails": {
     "06dinesh@gmail.com": [
@@ -547,6 +547,7 @@
       "Ojas Cafe"
     ],
     "admin@parallelcafeblr.com": [
+      "Parallel Cafe",
       "Prallle Cafe"
     ],
     "admin@pmksan.com": [
@@ -1582,6 +1583,9 @@
     "asianbites.mlr@gmail.com": [
       "Asian Bites"
     ],
+    "asilamin93@gmail.com": [
+      "Aminia Tollygunge"
+    ],
     "asithospitality@gmail.com": [
       "MOKRO"
     ],
@@ -2321,6 +2325,7 @@
       "Brickyard Resort"
     ],
     "buntyruchi84@gmail.com": [
+      "Veg Mantra",
       "Vegmantra"
     ],
     "burgerito555@gmail.com": [
@@ -3213,6 +3218,9 @@
     "dc@drincupcoffee.com": [
       "Drincup Cafe",
       "Drincup cafe Sambhajinagar"
+    ],
+    "dcoshcoffee@gmail.com": [
+      "Dcosh Coffee Cafe"
     ],
     "dcrepescafe@gmail.com": [
       "Dcrepes Cafe"
@@ -4123,6 +4131,9 @@
     "freashfoodsservices2020@gmail.com": [
       "JK Burgers"
     ],
+    "frescoshakery@gmail.com": [
+      "Fresco shakery"
+    ],
     "freshaislecafe@freshaisle.in": [
       "Fresh Aisle Cafe"
     ],
@@ -4207,6 +4218,9 @@
     ],
     "gaurav155@gmail.com": [
       "Taj bar and Restaurant"
+    ],
+    "gaurav@levista.in": [
+      "Cafe Levista"
     ],
     "gaurav@reelo.in": [
       "Bercos"
@@ -5385,6 +5399,9 @@
     ],
     "info@indianpantry.in": [
       "Indian Pantry"
+    ],
+    "info@jainsspiceyboxx.com": [
+      "Jain Spicy Box"
     ],
     "info@kccoindia.com": [
       "NEO"
@@ -6841,6 +6858,9 @@
     "madhavwindlass@gmail.com": [
       "Kiara Soul Kitchen"
     ],
+    "madhu.ponnekanti@gmail.com": [
+      "Tealogy Cafe"
+    ],
     "madhur.nhr@gmail.com": [
       "Ace Mica"
     ],
@@ -7324,6 +7344,9 @@
     ],
     "maskarelavkumar@gmail.com": [
       "Boom Boom Burger"
+    ],
+    "master@reelo.io": [
+      "Anand Home Store Bhandup"
     ],
     "masterlogin@reelo.io": [
       "Reelo Pizza"
@@ -8250,6 +8273,10 @@
     ],
     "nitrogrill1@gmail.com": [
       "Nitro Grill"
+    ],
+    "nizamatreelo@gmail.com": [
+      "Nizamat Hyerabad",
+      "Nizamat Hyerabad Fahaheel"
     ],
     "nk.garg92@gmail.com": [
       "BBi Booze Buzz Inhouse"
@@ -10251,6 +10278,12 @@
       "Skydeck Six",
       "Skydeck6"
     ],
+    "sadhik@ymail.com": [
+      "Silver Spoon"
+    ],
+    "sagandhi06@gmail.com": [
+      "Froozo Thane"
+    ],
     "sagar.bharne1904@gmail.com": [
       "Bharne"
     ],
@@ -10499,6 +10532,9 @@
     "sameed18@gmail.com": [
       "Natura Cafe"
     ],
+    "sameepchawla17@gmail.com": [
+      "Chawlas Champaran"
+    ],
     "sameer.advani@reelo.in": [
       "Bercos"
     ],
@@ -10569,6 +10605,7 @@
       "Chawlas 2 Since 1960",
       "Chelvis Coffee",
       "Club Elrow",
+      "Cocoa Bakery",
       "DANIEL PATISSIER",
       "DVG BENNE DOSA",
       "Dasshi Dimsum and sushi bar",
@@ -10707,6 +10744,9 @@
     "sanket_ganesh@yahoo.com": [
       "Ganesh gruh Udyog"
     ],
+    "sann.sanjay@gmail.com": [
+      "Thomsons Casa"
+    ],
     "sannank2@gmail.com": [
       "VABE"
     ],
@@ -10772,6 +10812,9 @@
     ],
     "sashijagnani@gmail.com": [
       "Chulha Chauki Restaurant"
+    ],
+    "satakhi@kongsiteabar.in": [
+      "Kongsi Tea Bar"
     ],
     "satarabrews@gmail.com": [
       "The Tea Toast Co"
@@ -11195,6 +11238,9 @@
     "shreejeerestuarant@gmail.com": [
       "Restaurant",
       "Shree Jee Restaurant"
+    ],
+    "shreejicoffeebar@gmail.com": [
+      "Shreeji Coffe Bar"
     ],
     "shreekismatkathiyawadi@gmail.com": [
       "Kismat Kathiyawadi Gotri"
@@ -12855,6 +12901,9 @@
     "unityventures120@gmail.com": [
       "Cafe Ciro"
     ],
+    "unnati.joshi@reelo.io": [
+      "Teapost"
+    ],
     "upackiyam@gmail.com": [
       "Little Haddock"
     ],
@@ -13609,5 +13658,5 @@
       "Zorko Gwalior"
     ]
   },
-  "generated_at": "2026-12-01T14:41:37+05:30"
+  "generated_at": "2026-12-02T21:17:38+05:30"
 }
