@@ -1,14 +1,14 @@
 {
   "date": "2026-12-01",
-  "fetched_at": "2026-12-02T21:16:54+05:30",
+  "fetched_at": "2026-12-04T01:46:53+05:30",
   "stable": false,
   "totals": {
     "sends": 1432,
     "brands": 1432,
-    "clicks": 81,
-    "ctr": 5.66,
+    "clicks": 82,
+    "ctr": 5.73,
     "sum_successful": 1952,
-    "sum_received": 1498
+    "sum_received": 1502
   },
   "by_signal": {
     "growth_driver": {
@@ -23,8 +23,8 @@
     },
     "significantly_down": {
       "sends": 246,
-      "clicks": 7,
-      "ctr": 2.85
+      "clicks": 8,
+      "ctr": 3.25
     },
     "loyalty": {
       "sends": 177,
@@ -135,8 +135,8 @@
     },
     "prod_dru_significantly_down_v2": {
       "sends": 1,
-      "clicks": 0,
-      "ctr": 0.0
+      "clicks": 1,
+      "ctr": 100.0
     },
     "prod_dru_significantly_up_v1": {
       "sends": 1,
@@ -152,8 +152,8 @@
     },
     "v2": {
       "sends": 1,
-      "clicks": 0,
-      "ctr": 0.0
+      "clicks": 1,
+      "ctr": 100.0
     },
     "v1": {
       "sends": 1,
