@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "fetched_at": "2026-12-05T07:29:59+05:30",
-  "stable": false,
+  "fetched_at": "2026-12-06T06:35:43+05:30",
+  "stable": true,
   "totals": {
     "sends": 1453,
     "brands": 1453,
