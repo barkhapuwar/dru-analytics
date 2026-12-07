@@ -1,12 +1,12 @@
 {
   "days_covered": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "emails": {
     "06dinesh@gmail.com": [
@@ -2171,6 +2171,9 @@
     "biz_qms@dcorbiz.com": [
       "Vintclub"
     ],
+    "bizconsultpi@gmail.com": [
+      "Beep Uncensored"
+    ],
     "bizzfnb@gmail.com": [
       "Bizz The Hotel"
     ],
@@ -3349,6 +3352,7 @@
       "Mast Biryani",
       "Molten Cave",
       "Neeru Bar and Kitchen",
+      "Nukkad Tea Cafe",
       "Pind Punjab",
       "Rajni Dosa",
       "THE RESIDENCY",
@@ -5276,6 +5280,9 @@
     "indranil@gmail.com": [
       "Joshh"
     ],
+    "infia.piyush@gmail.com": [
+      "Waffle Castle"
+    ],
     "infinitycafe00@gmail.com": [
       "Infinity"
     ],
@@ -6986,6 +6993,8 @@
       "Sandwizzaa"
     ],
     "mahesh.chandra@thedasaprakash.com": [
+      "Das Kitchens",
+      "DasaPrakash",
       "DasaPrakash Mustard Madras"
     ],
     "mahesh@blrbrewing.com": [
@@ -7690,6 +7699,9 @@
     ],
     "mohalla.theatre@gmail.com": [
       "MOHALLA"
+    ],
+    "mohalla@gmail.com": [
+      "Food Mohalla"
     ],
     "mohamednizar.mba09@gmail.com": [
       "Aasife Biriyani"
@@ -8967,6 +8979,9 @@
     "phirkeaditya@gmail.com": [
       "OHH KEBABS",
       "Unicorn cafe"
+    ],
+    "phoenixmarketcity@sbarroucf.com": [
+      "Sbarro New York Pizza"
     ],
     "pinkboxx14@gmail.com": [
       "Pink Box"
@@ -10793,6 +10808,7 @@
       "RCP Group",
       "Rai Chicken",
       "Risch Cafe",
+      "S Motiram Sweets",
       "SVM Group of Hotels",
       "Sagar Ratna",
       "Sandeep Global Ventures",
@@ -11973,6 +11989,7 @@
       "La Farine Patisserie"
     ],
     "sudhanshu.menon@gmail.com": [
+      "Dakshin Sutra",
       "South Indian Cafe"
     ],
     "sudhanshuverma026@gmail.com": [
@@ -13049,6 +13066,7 @@
     ],
     "umiyaventuresoperations@gmail.com": [
       "Big Scoop Cafe Nikol",
+      "Nuvvello",
       "Umiya Ventures"
     ],
     "uni.reelo@ioc.com": [
@@ -13885,5 +13903,5 @@
       "Zorko Gwalior"
     ]
   },
-  "generated_at": "2026-12-06T06:39:48+05:30"
+  "generated_at": "2026-12-07T06:57:13+05:30"
 }

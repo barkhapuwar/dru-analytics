@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "fetched_at": "2026-12-06T06:36:47+05:30",
-  "stable": false,
+  "fetched_at": "2026-12-07T06:52:24+05:30",
+  "stable": true,
   "notifications": [
     {
       "id": "55398435-3e01-472f-a28a-0516c1795c50",
@@ -2549,7 +2549,7 @@
       "tone": "v2",
       "external_id": "6696607ad388c1480566b39a",
       "successful": 4,
-      "received": 3,
+      "received": 4,
       "converted": 0,
       "clicked": false
     },
