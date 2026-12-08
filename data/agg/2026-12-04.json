@@ -1,14 +1,14 @@
 {
   "date": "2026-12-04",
-  "fetched_at": "2026-12-07T06:53:24+05:30",
-  "stable": false,
+  "fetched_at": "2026-12-08T12:01:17+05:30",
+  "stable": true,
   "totals": {
     "sends": 1463,
     "brands": 1463,
     "clicks": 83,
     "ctr": 5.67,
     "sum_successful": 2005,
-    "sum_received": 1544
+    "sum_received": 1545
   },
   "by_signal": {
     "growth_driver": {
