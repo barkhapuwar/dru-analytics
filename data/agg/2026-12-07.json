@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "fetched_at": "2026-12-09T09:44:57+05:30",
+  "fetched_at": "2026-12-10T13:58:33+05:30",
   "stable": false,
   "totals": {
     "sends": 1473,
@@ -8,7 +8,7 @@
     "clicks": 114,
     "ctr": 7.74,
     "sum_successful": 2024,
-    "sum_received": 1585
+    "sum_received": 1587
   },
   "by_signal": {
     "growth_driver": {

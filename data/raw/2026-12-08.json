@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "fetched_at": "2026-12-09T09:45:54+05:30",
+  "fetched_at": "2026-12-10T13:59:37+05:30",
   "stable": false,
   "notifications": [
     {
@@ -4514,7 +4514,7 @@
       "tone": "v1",
       "external_id": "6ac4919348329f0ccdb9defc",
       "successful": 2,
-      "received": 1,
+      "received": 2,
       "converted": 0,
       "clicked": false
     },
@@ -4814,7 +4814,7 @@
       "tone": "v1",
       "external_id": "69cf8b8c8dd0e722b5507f39",
       "successful": 4,
-      "received": 5,
+      "received": 6,
       "converted": 1,
       "clicked": true
     },
@@ -7904,7 +7904,7 @@
       "tone": "v1",
       "external_id": "6a895ce1b9d7190d5e3dec06",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -8924,7 +8924,7 @@
       "tone": "v1",
       "external_id": "6a636aa6b510c90b97d3ce90",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -10064,7 +10064,7 @@
       "tone": "v1",
       "external_id": "6a154246c0bac6dc2ddc644d",
       "successful": 2,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -11234,7 +11234,7 @@
       "tone": "v1",
       "external_id": "68662bcbdb565d698d5589a8",
       "successful": 1,
-      "received": 3,
+      "received": 5,
       "converted": 0,
       "clicked": false
     },
@@ -11369,7 +11369,7 @@
       "tone": "v1",
       "external_id": "6a195bc0b6099dd182060fde",
       "successful": 2,
-      "received": 1,
+      "received": 2,
       "converted": 1,
       "clicked": true
     },
@@ -16274,7 +16274,7 @@
       "tone": "v1",
       "external_id": "69f734c3fab186acaabfa2b1",
       "successful": 2,
-      "received": 1,
+      "received": 2,
       "converted": 0,
       "clicked": false
     },
@@ -18539,7 +18539,7 @@
       "tone": "v1",
       "external_id": "6996d015b0fd7577455d1409",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
