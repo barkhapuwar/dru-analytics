@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-11T15:24:16+05:30",
+  "generated_at": "2026-12-12T15:47:50+05:30",
   "opened_ids": [
     981638954102,
     981703282447,
@@ -228,7 +228,7 @@
     "growth_yearly": 1711
   },
   "sent": 1473,
-  "settling": true,
+  "settling": false,
   "state": {
     "captured": "2026-12-08",
     "growth": 2397,
@@ -264,7 +264,7 @@
         "label": "confirmed on device 2026-12-07",
         "source": "OneSignal Confirmed Delivery \u2014 a device-side receipt. OneSignal's docs note it undercounts (offline devices, OS restrictions), so treat it as a floor.",
         "unit": "businesses",
-        "value": 1256
+        "value": 1257
       },
       "source": "OneSignal \u2014 the DRU push was delivered (accepted by APNs / FCM) on 2026-12-07. This is OneSignal's Delivered metric.",
       "unit": "businesses",

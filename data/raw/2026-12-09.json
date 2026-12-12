@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "fetched_at": "2026-12-11T15:22:22+05:30",
+  "fetched_at": "2026-12-12T15:44:59+05:30",
   "stable": false,
   "notifications": [
     {
@@ -11324,7 +11324,7 @@
       "tone": "v2",
       "external_id": "6a16a069917347a28423240a",
       "successful": 4,
-      "received": 2,
+      "received": 3,
       "converted": 0,
       "clicked": false
     },
@@ -11609,7 +11609,7 @@
       "tone": "v2",
       "external_id": "6a636aa6b510c90b97d3ce90",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },

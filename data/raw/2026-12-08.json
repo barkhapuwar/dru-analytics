@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "fetched_at": "2026-12-11T15:21:16+05:30",
-  "stable": false,
+  "fetched_at": "2026-12-12T15:44:02+05:30",
+  "stable": true,
   "notifications": [
     {
       "id": "2bfc242f-0144-44c1-9ad3-47a41b5fb151",
@@ -8924,7 +8924,7 @@
       "tone": "v1",
       "external_id": "6a636aa6b510c90b97d3ce90",
       "successful": 1,
-      "received": 1,
+      "received": 2,
       "converted": 0,
       "clicked": false
     },
@@ -17624,7 +17624,7 @@
       "tone": "v1",
       "external_id": "68cd0d2d4831269007adf4f5",
       "successful": 4,
-      "received": 3,
+      "received": 4,
       "converted": 0,
       "clicked": false
     },
