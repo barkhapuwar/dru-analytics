@@ -1,12 +1,12 @@
 {
   "days_covered": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "emails": {
     "06dinesh@gmail.com": [
@@ -126,6 +126,9 @@
     ],
     "aarkabakery@gmail.com": [
       "Aarka bakers"
+    ],
+    "aarohambyhari@gmail.com": [
+      "Aaroham By Hari"
     ],
     "aaron@knockout.com": [
       "Knockout Sports Bar"
@@ -826,6 +829,9 @@
     ],
     "amandeep@roasterycoffee.co.in": [
       "Roastery X Colocal X PS Cheese"
+    ],
+    "amangupta1109@gmail.com": [
+      "Chandra Marwadi"
     ],
     "amanmurthaliya@gmail.com": [
       "Pizzaiiolo"
@@ -2514,6 +2520,9 @@
     "cafebuddyespressokharadi@gmail.com": [
       "Cafe Buddys Espresso"
     ],
+    "cafecavu@gmail.com": [
+      "Cavu Cafe"
+    ],
     "cafecourtyard21@gmail.com": [
       "Cafe Courtyard"
     ],
@@ -3392,6 +3401,7 @@
     "deepshikha.malav@reelo.io": [
       "Andhra Vaibhavam",
       "Bobakat",
+      "CHIQBY",
       "Chai Kaari",
       "Coffee Dude",
       "Dhe Puttu",
@@ -3438,6 +3448,12 @@
     ],
     "dessertdelights2024@gmail.com": [
       "Alice in Gelatoland"
+    ],
+    "dessertisland64@gmail.com": [
+      "7th Heaven Kolkata"
+    ],
+    "dessertkolkata64@outlook.com": [
+      "7th Heaven Kolkata"
     ],
     "dessertsnmorecafe@gmail.com": [
       "Desserts and more"
@@ -4208,6 +4224,9 @@
     "foodtrix23@gmail.com": [
       "Cheesecake Masters"
     ],
+    "footfallmetrics@gmail.com": [
+      "Coffee Mechanics"
+    ],
     "forestarabianmandiresturant@gmail.com": [
       "Forest Arabian Mandi"
     ],
@@ -4462,6 +4481,7 @@
       "Cluckin"
     ],
     "gloria.ahmedabad@gmail.com": [
+      "Gloria Restaurant",
       "Gloria Restaurant & Banquets"
     ],
     "glpriyapatnaik@gmail.com": [
@@ -8409,6 +8429,9 @@
     "nido@nidoahmedabad.com": [
       "NIDO"
     ],
+    "niharikachandel1202@gmail.com": [
+      "Mirchi N Mocha"
+    ],
     "nihit.s.naruka@anjanimedical.in": [
       "Anjani Medical",
       "Anjani Medical CISF"
@@ -9538,6 +9561,9 @@
     "priyagajarao@gmail.com": [
       "Yummy Kitchen"
     ],
+    "priyank.yadav@mbchicken.in": [
+      "MB Chicken"
+    ],
     "priyanka.pathak@hocco.in": [
       "Hella Good Pizzeria SBR"
     ],
@@ -9829,6 +9855,10 @@
     ],
     "rajadhanicreams@gmail.com": [
       "Rajadhani Ice Creams"
+    ],
+    "rajakbari1385@gmail.com": [
+      "RAJNI RESTAURANT AND CAFE",
+      "The Rajni Restaurant"
     ],
     "rajaneesh.k@cyms.in": [
       "Suku Hennur"
@@ -12175,6 +12205,9 @@
     "straightsalon1@gmail.com": [
       "Straight Salon"
     ],
+    "streetkitchenrewa@gmail.com": [
+      "The Street Kitchen"
+    ],
     "stupendousmgmt@gmail.com": [
       "Sphere lounge"
     ],
@@ -13160,6 +13193,9 @@
     "tirupati@sbarroucf.com": [
       "Sbarro New York Pizza"
     ],
+    "tirupatitpty1@dumont.in": [
+      "Dumont India"
+    ],
     "tisin1346@gmail.com": [
       "New crispee town"
     ],
@@ -13800,6 +13836,9 @@
     "vishalnaharukd@gmail.co": [
       "Slyde by Crave Junction"
     ],
+    "vishalrajreddyp@gmail.com": [
+      "AnTeRa Kitchen and Bar"
+    ],
     "vishalsethi17@gmail.com": [
       "Batter and Co"
     ],
@@ -14138,6 +14177,7 @@
       "GAG Coffee Co"
     ],
     "zeel.panchal@reelo.io": [
+      "Bhandare Walas",
       "IBC brewery"
     ],
     "zencafekalaghoda@gmail.com": [
@@ -14179,5 +14219,5 @@
       "Zorko Gwalior"
     ]
   },
-  "generated_at": "2026-12-12T15:47:40+05:30"
+  "generated_at": "2026-12-13T13:37:10+05:30"
 }
