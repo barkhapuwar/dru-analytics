@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-15T20:20:33+05:30",
+  "generated_at": "2026-12-16T14:33:20+05:30",
   "opened_ids": [
     981630514298,
     981636921961,
@@ -186,7 +186,7 @@
     "growth_yearly": 1709
   },
   "sent": 1517,
-  "settling": true,
+  "settling": false,
   "state": {
     "captured": "2026-12-12",
     "growth": 2448,

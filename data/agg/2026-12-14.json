@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "fetched_at": "2026-12-15T20:19:44+05:30",
+  "fetched_at": "2026-12-16T14:31:25+05:30",
   "stable": false,
   "totals": {
     "sends": 1535,
@@ -8,7 +8,7 @@
     "clicks": 111,
     "ctr": 7.23,
     "sum_successful": 2121,
-    "sum_received": 1628
+    "sum_received": 1631
   },
   "by_signal": {
     "growth_driver": {
@@ -156,7 +156,7 @@
     "missing_external_id": 0,
     "brands_with_multiple_sends": 1,
     "max_sends_to_one_brand": 2,
-    "received_gt_successful": 3,
+    "received_gt_successful": 4,
     "converted_gt_received": 1
   }
 }
