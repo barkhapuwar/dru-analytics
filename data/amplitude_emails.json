@@ -1,12 +1,12 @@
 {
   "days_covered": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "emails": {
     "06dinesh@gmail.com": [
@@ -223,6 +223,7 @@
       "The Dessert Stop",
       "Topi Vappa Biriyani",
       "Toredo Cafe",
+      "Tropica Cafe",
       "Tropika Brewing Co",
       "TwistOn",
       "Umami Wok",
@@ -993,6 +994,9 @@
     ],
     "amzerafoodandbeveragesco@gmail.com": [
       "Italian Scoops"
+    ],
+    "analyse@frsholdings.in": [
+      "CAFE ICE MAGIC"
     ],
     "anand.bhele@gmail.com": [
       "Meet N Melt"
@@ -2756,7 +2760,13 @@
     "cdhmallofindia@gmail.com": [
       "Cafe Delhi Heights"
     ],
+    "cdhmof@gmail.com": [
+      "Cafe Delhi Heights"
+    ],
     "cdhmohali@gmail.com": [
+      "Cafe Delhi Heights"
+    ],
+    "cdhnsp@gmail.com": [
       "Cafe Delhi Heights"
     ],
     "cdhparagon@gmail.com": [
@@ -5227,6 +5237,9 @@
     "hotelnewpunjab26@gmail.com": [
       "Hotel New Punjab Lodging"
     ],
+    "hotelorientblue@gmail.com": [
+      "Orient Blue Restaurant"
+    ],
     "hotelpanchamrutveg@gmail.com": [
       "Hotel Panchamrut"
     ],
@@ -7571,6 +7584,9 @@
     "marketing@ilabengaluru.com": [
       "ILA Bengaluru"
     ],
+    "marketing@julianas.in": [
+      "Julianas Bistro"
+    ],
     "marketing@kawaland.id": [
       "Kawaland Resort Group"
     ],
@@ -7647,6 +7663,9 @@
     ],
     "marketing@zimagourmet.com": [
       "Zima Bandra"
+    ],
+    "marketing@zomoz.co.in": [
+      "Zomoz"
     ],
     "marketing_gbh@gratefulbread.in": [
       "Chianti Ristorante"
@@ -7908,6 +7927,9 @@
     ],
     "mkof.2019@gmail.com": [
       "BBC"
+    ],
+    "mm.arundhuti@reelo.com": [
+      "Mullukh Marathha"
     ],
     "mnz.jawed@gmail.com": [
       "Aromas Of Delhi 6"
@@ -9756,6 +9778,9 @@
     "qsr.ops4@lbf.co.in": [
       "Smiley Points"
     ],
+    "qsr.ops5@lbf.co.in": [
+      "Smiley Points"
+    ],
     "qsr.ops6@lbf.co.in": [
       "Smiley Points"
     ],
@@ -10346,6 +10371,9 @@
     ],
     "rickyscookie@gmail.com": [
       "Rickys Cookies"
+    ],
+    "rinkutyagi84@yahoo.com": [
+      "Pizza plus"
     ],
     "rishab.verma@rivehospitality.com": [
       "THERAPY",
@@ -11114,6 +11142,7 @@
       "Spice Hub Restro Cafe",
       "The Burger Company",
       "The Burgery In",
+      "The Good Stuff",
       "Zomoz"
     ],
     "sandeep@reelo.io": [
@@ -14295,5 +14324,5 @@
       "Zorko Gwalior"
     ]
   },
-  "generated_at": "2026-12-16T14:33:18+05:30"
+  "generated_at": "2026-12-17T06:34:30+05:30"
 }
