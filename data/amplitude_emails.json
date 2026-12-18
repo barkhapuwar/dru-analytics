@@ -1,12 +1,12 @@
 {
   "days_covered": [
-    "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "emails": {
     "06dinesh@gmail.com": [
@@ -190,6 +190,7 @@
       "Copper Chimney",
       "Crave Kenya",
       "Deccan Brews Cafe",
+      "Dhanturi Group of Hotels",
       "Funky Monkeys",
       "Gattus Urban Chowpatty",
       "Goat Brew",
@@ -213,6 +214,7 @@
       "Qaffeine",
       "Quarter Peter",
       "Royal Rasoi",
+      "Saints Chocolate",
       "Sheikh Chang Singh",
       "Sips and Loaves",
       "Sly Granny",
@@ -221,6 +223,7 @@
       "Suka Brew and Kitchen",
       "Sultan House of Biryani",
       "Sundays",
+      "Th Falooda Shop",
       "The Bierhaus",
       "The Brown",
       "The Dessert Stop",
@@ -5587,7 +5590,8 @@
       "ORIOLCAFE"
     ],
     "info@dakshinayan.in": [
-      "Dakshinayan"
+      "Dakshinayan",
+      "Dakshinayan Navrangpura"
     ],
     "info@dangeedums.com": [
       "Dangee Dums"
@@ -8941,6 +8945,9 @@
     "operations@sankalponline.com": [
       "Sankalp Group"
     ],
+    "operations@thebababean.com": [
+      "The Baba Bean"
+    ],
     "operations@troomskids.com": [
       "Trooms Kids"
     ],
@@ -11411,6 +11418,9 @@
     "saurabh@thehubofeureka.com": [
       "The Brown"
     ],
+    "saurabh_goyal03@hotmail.com": [
+      "Veg Mantra"
+    ],
     "sauravchauhan1024@gmail.com": [
       "Grand Rajvanshi"
     ],
@@ -12443,6 +12453,9 @@
     "sujeet@pangeo.com": [
       "Pangeo"
     ],
+    "sujyothi@mystylecommunications.com": [
+      "Madduru Vah Day"
+    ],
     "sukalyan@roasterycoffee.co.in": [
       "Roastery X Colocal X PS Cheese"
     ],
@@ -13127,6 +13140,9 @@
     ],
     "thehouseofmori@gmail.com": [
       "House Of Mori"
+    ],
+    "theimperialspoon@gmail.com": [
+      "The Imperial Spoon"
     ],
     "theindianmasalaco@gmail.com": [
       "Bari Bari"
@@ -14252,6 +14268,9 @@
     "yatikvarshney@gmail.com": [
       "Desi Baniye"
     ],
+    "ydalmia04@gmail.com": [
+      "Desserts n more"
+    ],
     "yelahanka@dumont.in": [
       "Dumont India"
     ],
@@ -14361,5 +14380,5 @@
       "Zorko Gwalior"
     ]
   },
-  "generated_at": "2026-12-18T04:32:14+05:30"
+  "generated_at": "2026-12-19T04:32:44+05:30"
 }
