@@ -1,12 +1,12 @@
 {
   "days_covered": [
-    "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "emails": {
     "06dinesh@gmail.com": [
@@ -811,6 +811,9 @@
       "BeanBoard",
       "BeanBoard Cafe"
     ],
+    "allinndiacafe2026@gmail.com": [
+      "All India Cafe"
+    ],
     "allor.pmclr@phoenixmills.com": [
       "Bell Coins"
     ],
@@ -1335,6 +1338,9 @@
     ],
     "anushka@ootathindi.com": [
       "Oota Thindi"
+    ],
+    "anushka@piearesquarepizza.com": [
+      "PIE ARE SQUARE PIZZA"
     ],
     "anushka@rambhavan.com": [
       "Ram Bhavan"
@@ -7194,6 +7200,7 @@
       "Bercos"
     ],
     "mad4barbque@gmail.com": [
+      "Mad 4 Bar B Que",
       "Mad 4 bar b que"
     ],
     "madeep12792@gmail.com": [
@@ -11661,6 +11668,9 @@
     "shbhatt.2005@gmail.com": [
       "United Farmers Creamery"
     ],
+    "sheenama2@gmail.com": [
+      "Get Desserted"
+    ],
     "sheheer@bektash.in": [
       "Bektash"
     ],
@@ -14380,5 +14390,5 @@
       "Zorko Gwalior"
     ]
   },
-  "generated_at": "2026-12-19T04:32:44+05:30"
+  "generated_at": "2026-12-20T04:01:55+05:30"
 }
