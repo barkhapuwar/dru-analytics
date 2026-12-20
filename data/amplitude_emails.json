@@ -1,12 +1,12 @@
 {
   "days_covered": [
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "emails": {
     "06dinesh@gmail.com": [
@@ -897,6 +897,9 @@
     ],
     "amberdalmia@gmail.com": [
       "Desserts n more"
+    ],
+    "ambiencerestro2019@gmail.com": [
+      "Ambience Restaurant"
     ],
     "ame.ranchioffice@gmail.com": [
       "Anardana"
@@ -8589,6 +8592,9 @@
     "nilesh.chauhan@reelo.io": [
       "The Great Kebab Factory"
     ],
+    "nilesh0997@gmail.com": [
+      "Zen Z cafe"
+    ],
     "nilesh71183@gmail.com": [
       "Oota Thindi"
     ],
@@ -14390,5 +14396,5 @@
       "Zorko Gwalior"
     ]
   },
-  "generated_at": "2026-12-20T04:01:55+05:30"
+  "generated_at": "2026-12-21T04:13:39+05:30"
 }
