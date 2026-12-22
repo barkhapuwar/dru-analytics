@@ -1,12 +1,12 @@
 {
   "days_covered": [
-    "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "emails": {
     "06dinesh@gmail.com": [
@@ -654,6 +654,9 @@
     "agarwaldev9140@gmail.com": [
       "Khadak singh da dhaba"
     ],
+    "agourmesserie@gmail.com": [
+      "A Gourmesserie"
+    ],
     "agrawalank88@gmail.com": [
       "The Beer Cafe"
     ],
@@ -972,6 +975,9 @@
     ],
     "amitrana@frozenfun.com": [
       "Frozen Fun"
+    ],
+    "amitsingh@sfmpl.in": [
+      "Sandwizzaa"
     ],
     "ammachischayakkada@gmail.com": [
       "ACB",
@@ -4264,6 +4270,9 @@
     "foodcostas@gmail.com": [
       "Foodcostas Cafe"
     ],
+    "foodies@bonamigos.in": [
+      "bon amigos"
+    ],
     "foodmitahara@gmail.com": [
       "Beyrut"
     ],
@@ -5402,6 +5411,9 @@
       "Idli Sundaram"
     ],
     "ifc@reelo.in": [
+      "Bercos"
+    ],
+    "ifcbercos@reelo.in": [
       "Bercos"
     ],
     "ikdas@sbarroucf.com": [
@@ -12927,6 +12939,9 @@
       "BurgerMan",
       "BurgerMan ALWARPET"
     ],
+    "tech@burgonomics.com": [
+      "Burgonomics"
+    ],
     "tech@socoffee.club": [
       "SoCoffee"
     ],
@@ -13861,6 +13876,9 @@
     "vijay@dumont.in": [
       "Dumont India"
     ],
+    "vijay@hedgecafe.com": [
+      "Hedge Cafe"
+    ],
     "vijay@oormumbai.com": [
       "OOR"
     ],
@@ -14396,5 +14414,5 @@
       "Zorko Gwalior"
     ]
   },
-  "generated_at": "2026-12-21T04:13:39+05:30"
+  "generated_at": "2026-12-22T07:21:02+05:30"
 }

@@ -1,20 +1,20 @@
 {
   "date": "2026-12-20",
-  "fetched_at": "2026-12-21T04:12:28+05:30",
+  "fetched_at": "2026-12-22T07:14:58+05:30",
   "stable": false,
   "totals": {
     "sends": 1528,
     "brands": 1528,
-    "clicks": 102,
-    "ctr": 6.68,
+    "clicks": 105,
+    "ctr": 6.87,
     "sum_successful": 2106,
-    "sum_received": 1577
+    "sum_received": 1584
   },
   "by_signal": {
     "growth_driver": {
       "sends": 325,
-      "clicks": 24,
-      "ctr": 7.38
+      "clicks": 26,
+      "ctr": 8.0
     },
     "significantly_down": {
       "sends": 248,
@@ -33,8 +33,8 @@
     },
     "significantly_up": {
       "sends": 171,
-      "clicks": 7,
-      "ctr": 4.09
+      "clicks": 8,
+      "ctr": 4.68
     },
     "aov": {
       "sends": 168,
@@ -75,8 +75,8 @@
   "by_template": {
     "prod_dru_growth_driver_v1": {
       "sends": 324,
-      "clicks": 23,
-      "ctr": 7.1
+      "clicks": 25,
+      "ctr": 7.72
     },
     "prod_dru_significantly_down_v1": {
       "sends": 248,
@@ -95,8 +95,8 @@
     },
     "prod_dru_significantly_up_v1": {
       "sends": 171,
-      "clicks": 7,
-      "ctr": 4.09
+      "clicks": 8,
+      "ctr": 4.68
     },
     "prod_dru_aov_v1": {
       "sends": 168,
@@ -142,8 +142,8 @@
   "by_tone": {
     "v1": {
       "sends": 1527,
-      "clicks": 101,
-      "ctr": 6.61
+      "clicks": 104,
+      "ctr": 6.81
     },
     "v0": {
       "sends": 1,

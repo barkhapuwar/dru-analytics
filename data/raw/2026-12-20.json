@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "fetched_at": "2026-12-21T04:12:28+05:30",
+  "fetched_at": "2026-12-22T07:14:58+05:30",
   "stable": false,
   "notifications": [
     {
@@ -629,7 +629,7 @@
       "tone": "v1",
       "external_id": "6a044e0be370eeacac76e4f9",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -3794,7 +3794,7 @@
       "tone": "v1",
       "external_id": "6a636aa6b510c90b97d3ce90",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -7875,8 +7875,8 @@
       "external_id": "679a032f4edc7507ef18ab7b",
       "successful": 1,
       "received": 1,
-      "converted": 0,
-      "clicked": false
+      "converted": 1,
+      "clicked": true
     },
     {
       "id": "ec6f756f-4996-4ac2-a0a2-7ea6f1ba1c39",
@@ -8415,8 +8415,8 @@
       "external_id": "660267f17c7f6ffe279e9534",
       "successful": 2,
       "received": 1,
-      "converted": 0,
-      "clicked": false
+      "converted": 1,
+      "clicked": true
     },
     {
       "id": "052b83bb-d2e4-463b-aca2-6599dd6eab75",
@@ -8579,7 +8579,7 @@
       "tone": "v1",
       "external_id": "63d2ef5004d726e187b46bb6",
       "successful": 13,
-      "received": 11,
+      "received": 12,
       "converted": 0,
       "clicked": false
     },
@@ -11609,7 +11609,7 @@
       "tone": "v1",
       "external_id": "6afb0a4705f4950c90afa543",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -18869,7 +18869,7 @@
       "tone": "v1",
       "external_id": "6ac4919348329f0ccdb9defc",
       "successful": 2,
-      "received": 1,
+      "received": 2,
       "converted": 0,
       "clicked": false
     },
@@ -21149,7 +21149,7 @@
       "tone": "v1",
       "external_id": "63afe41cb4a188138fcc3741",
       "successful": 2,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -21420,8 +21420,8 @@
       "external_id": "6a69ddd8f2b5260960637c5d",
       "successful": 2,
       "received": 2,
-      "converted": 0,
-      "clicked": false
+      "converted": 1,
+      "clicked": true
     },
     {
       "id": "cb1d392a-ff7a-4450-9ff3-cb16b57d0dc0",
@@ -22469,7 +22469,7 @@
       "tone": "v1",
       "external_id": "6acbd498f9d95d0aba7d3870",
       "successful": 3,
-      "received": 1,
+      "received": 2,
       "converted": 0,
       "clicked": false
     },
