@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "fetched_at": "2026-12-23T05:29:29+05:30",
+  "fetched_at": "2026-12-24T05:21:28+05:30",
   "stable": false,
   "notifications": [
     {
@@ -4605,8 +4605,8 @@
       "external_id": "69dcd692f72b6a1f0f0f57e5",
       "successful": 3,
       "received": 2,
-      "converted": 0,
-      "clicked": false
+      "converted": 1,
+      "clicked": true
     },
     {
       "id": "fb6dbe7a-81e2-4436-99ca-32b0fe8eb273",
@@ -13184,7 +13184,7 @@
       "tone": "v0",
       "external_id": "63d2ef5004d726e187b46bb6",
       "successful": 13,
-      "received": 11,
+      "received": 12,
       "converted": 0,
       "clicked": false
     },
@@ -14729,7 +14729,7 @@
       "tone": "v0",
       "external_id": "6696607ad388c1480566b39a",
       "successful": 3,
-      "received": 3,
+      "received": 4,
       "converted": 0,
       "clicked": false
     },
@@ -20370,8 +20370,8 @@
       "external_id": "695b5a0e7074baa7af2f61c8",
       "successful": 2,
       "received": 2,
-      "converted": 0,
-      "clicked": false
+      "converted": 1,
+      "clicked": true
     },
     {
       "id": "f942cec3-a75a-47af-900c-ab69db2b3d1f",
@@ -20684,7 +20684,7 @@
       "tone": "v0",
       "external_id": "6a6703660a793a083e691563",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
