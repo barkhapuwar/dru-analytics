@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "fetched_at": "2026-12-24T05:22:30+05:30",
+  "fetched_at": "2026-12-25T05:13:07+05:30",
   "stable": false,
   "notifications": [
     {
@@ -3494,7 +3494,7 @@
       "tone": "v1",
       "external_id": "6aff2596f388eb0e668cc9f4",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -3554,7 +3554,7 @@
       "tone": "v1",
       "external_id": "6a0aa286679586454c2eff63",
       "successful": 1,
-      "received": 9,
+      "received": 10,
       "converted": 0,
       "clicked": false
     },
@@ -6464,7 +6464,7 @@
       "tone": "v1",
       "external_id": "6af1d85d60e35f0d1ab0c320",
       "successful": 2,
-      "received": 1,
+      "received": 2,
       "converted": 0,
       "clicked": false
     },
@@ -10259,7 +10259,7 @@
       "tone": "v1",
       "external_id": "666892724ceeca3be37f0ec5",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -12194,7 +12194,7 @@
       "tone": "v1",
       "external_id": "6afc5a240ba71a0cd5fb6075",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -14099,7 +14099,7 @@
       "tone": "v1",
       "external_id": "6a73f388aad39f09f73f542c",
       "successful": 2,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -14219,7 +14219,7 @@
       "tone": "v1",
       "external_id": "672124fb45f4280d9d7004ba",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -15494,7 +15494,7 @@
       "tone": "v1",
       "external_id": "6a2bba763380b4b097a674f3",
       "successful": 2,
-      "received": 1,
+      "received": 2,
       "converted": 0,
       "clicked": false
     },
@@ -20669,7 +20669,7 @@
       "tone": "v1",
       "external_id": "6a6703660a793a083e691563",
       "successful": 1,
-      "received": 0,
+      "received": 1,
       "converted": 0,
       "clicked": false
     },
@@ -20984,7 +20984,7 @@
       "tone": "v1",
       "external_id": "6a7ed88aff323d0950d14774",
       "successful": 3,
-      "received": 2,
+      "received": 3,
       "converted": 0,
       "clicked": false
     },
