@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "fetched_at": "2026-12-25T05:14:15+05:30",
+  "fetched_at": "2026-12-26T05:02:56+05:30",
   "stable": false,
   "totals": {
     "sends": 1445,
@@ -8,7 +8,7 @@
     "clicks": 78,
     "ctr": 5.4,
     "sum_successful": 1906,
-    "sum_received": 1220
+    "sum_received": 1227
   },
   "by_signal": {
     "historically_great": {

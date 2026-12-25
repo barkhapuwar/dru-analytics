@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "fetched_at": "2026-12-25T05:13:07+05:30",
+  "fetched_at": "2026-12-26T05:01:55+05:30",
   "stable": false,
   "notifications": [
     {
@@ -13635,8 +13635,8 @@
       "external_id": "66d020f9a9b49da8830a4e45",
       "successful": 1,
       "received": 1,
-      "converted": 0,
-      "clicked": false
+      "converted": 1,
+      "clicked": true
     },
     {
       "id": "a42a8d32-51d7-4984-aa54-01da10639668",
